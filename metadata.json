@@ -1,0 +1,5 @@
+{
+  "name": "LibManager Pro - API Tester",
+  "description": "A comprehensive dashboard for testing and managing a Spring-based library API, featuring books, users, and loans management with real-time feedback.",
+  "requestFramePermissions": []
+}
