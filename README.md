@@ -11,6 +11,11 @@ LibManager Pro is a professional library management system frontend that allows 
 
 The application is designed as an API testing tool that integrates seamlessly with a Spring Boot backend API.
 
+### 🔗 Backend API Repository
+**Spring Boot Library API**: [https://github.com/Heritier205/spring_Library_API.git](https://github.com/Heritier205/spring_Library_API.git)
+
+This frontend application connects to the Spring Boot API backend. Make sure to clone and run the API repository alongside this application.
+
 ## ✨ Features
 
 ### 📚 Book Management
